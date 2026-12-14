@@ -7,7 +7,7 @@ Type=simple
 User=__APP__
 Group=__APP__
 WorkingDirectory=__INSTALL_DIR__/
-ExecStart=__INSTALL_DIR__/filegator -c __INSTALL_DIR__/config.yaml
+ExecStart=__INSTALL_DIR__/filegator -addr 127.0.0.1:__PORT__
 StandardOutput=append:/var/log/__APP__/__APP__.log
 Restart=on-failure
 
