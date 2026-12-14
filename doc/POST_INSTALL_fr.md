@@ -1,1 +1,1 @@
-Se connecter avec l'identifiant par défaut `admin`.
+Connectez-vous avec les identifiants par défaut `admin` et `admin123`. Changez le mot de passe immédiatement !

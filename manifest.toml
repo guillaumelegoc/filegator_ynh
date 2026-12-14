@@ -44,10 +44,6 @@ default = "/filegator"
 type = "group"
 default = "visitors"
 
-[install.password]
-help.en = "This password will be used by the `admin` user"
-type = "password"
-
 [resources]
 
 [resources.sources]

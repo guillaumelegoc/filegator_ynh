@@ -1,1 +1,1 @@
-Login with default credentials `admin`.
+Login with default credentials `admin` and `admin123`. Change the password immediately !
