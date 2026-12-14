@@ -7,7 +7,7 @@ name = "FileGator"
 description.en = "Multi-User File Manager"
 description.fr = "Gestionnaire de fichiers multi-utilisateurs"
 
-version = "7.14.3~ynh1"
+version = "8.1.1~ynh1"
 
 maintainers = ["eric_G"]
 
@@ -22,7 +22,7 @@ fund = "https://www.patreon.com/alcalbg"
 [integration]
 yunohost = ">= 12.1.39"
 helpers_version = "2.1"
-architectures = "all"
+architectures = ["amd64", "arm64", "armhf"]
 multi_instance = true
 
 ldap = false
@@ -33,41 +33,39 @@ ram.build = "130M"
 ram.runtime = "50M"
 
 [install]
-    [install.domain]
-    type = "domain"
+[install.domain]
+type = "domain"
 
-    [install.path]
-    type = "path"
-    default = "/filegator"
+[install.path]
+type = "path"
+default = "/filegator"
 
-    [install.init_main_permission]
-    type = "group"
-    default = "visitors"
+[install.init_main_permission]
+type = "group"
+default = "visitors"
 
-    [install.language]
-    ask.en = "Choose the application language"
-    ask.fr = "Choisissez la langue de l'application"
-    type = "select"
-    choices = ["english", "french", "german", "italian", "spanish"]
-    default = "french"
+[install.password]
+help.en = "This password will be used by the `admin` user"
+type = "password"
 
 [resources]
 
-    [resources.sources]
+[resources.sources]
 
-    [resources.sources.main]
-    url = "https://github.com/filegator/static/raw/master/builds/filegator_v7.14.3.zip"
-    sha256 = "65b6d5d7893bb8daad524b97ca84405a824f71cdcdae1b4e3ecb8e78f8012f17"
+[resources.sources.main]
+in_subdir = false
+extract = true
+amd64.url = "https://github.com/filegator/filegator/releases/download/v8.1.1/filegator_v8.1.1_linux_amd64.tar.gz"
+amd64.sha256 = "9c3568cb8dc725fcf5afdee06f4e4f70d092e443a4efdfafa4ead090038ded8a"
+arm64.url = "https://github.com/filegator/filegator/releases/download/v8.1.1/filegator_v8.1.1_linux_arm64.tar.gz"
+arm64.sha256 = "6159b14be59926ff83f2984d21879899d9d35ef60601d496c455d0e2d4859acf"
+armhf.url = "https://github.com/filegator/filegator/releases/download/v8.1.1/filegator_v8.1.1_linux_armv7.tar.gz"
+armhf.sha256 = "3c154d058677b17496589b8f66bd243287f24b288b0cc92bae323b218999b5a2"
+[resources.system_user]
 
-    [resources.system_user]
+[resources.install_dir]
 
-    [resources.install_dir]
-    group = "www-data:r-x"
+[resources.data_dir]
 
-    [resources.data_dir]
-
-    [resources.permissions]
-    main.url = "/"
-
-    [resources.apt]
-    packages = "php8.5-zip, php8.5-mbstring, php8.5-dom, php8.5-xml"
+[resources.permissions]
+main.url = "/"

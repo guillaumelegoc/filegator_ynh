@@ -1,0 +1,80 @@
+{
+  "download_inline": [
+    "pdf",
+    "jpg",
+    "jpeg",
+    "png",
+    "gif",
+    "webp",
+    "bmp",
+    "avif"
+  ],
+  "lockout_attempts": 5,
+  "lockout_timeout": 15,
+  "frontend_dir": "",
+  "frontend_config": {
+    "app_name": "FileGator",
+    "logo": "/img/filegator-logo.svg",
+    "logo_dark": "/img/filegator-logo-dark.svg",
+    "language": "english",
+    "language_selection": true,
+    "date_format": "YYYY/MM/DD HH:mm:ss",
+    "upload_max_size": 104857600,
+    "upload_chunk_size": 1048576,
+    "upload_simultaneous": 3,
+    "default_archive_name": "archive.zip",
+    "editable": [
+      ".txt",
+      ".css",
+      ".js",
+      ".ts",
+      ".html",
+      ".json",
+      ".md"
+    ],
+    "guest_redirection": "",
+    "search_simultaneous": 5,
+    "filter_entries": [],
+    "max_width": 960
+  },
+  "security": {
+    "csrf_protection": true,
+    "session_key": "",
+    "session_ttl": 28800,
+    "secure_cookies": false,
+    "ip_allowlist": [],
+    "ip_denylist": [],
+    "trusted_ip_header": "",
+    "headers": {},
+    "allow_password_change": true,
+    "allow_logout": true
+  },
+  "storage": {
+    "type": "local",
+    "root": "__DATA_DIR__",
+    "min_free_percent": 10,
+    "sftp": {},
+    "s3": {}
+  },
+  "auth": {
+    "type": "json",
+    "users_file": "private/users.json",
+    "ldap": {},
+    "sql": {}
+  },
+  "logging": {
+    "enabled": true,
+    "file": "-",
+    "level": "info",
+    "max_size": 0
+  },
+  "sso": {
+    "applications": []
+  },
+  "sharing": {
+    "enabled": false,
+    "allow_users": true,
+    "lifetime": 604800,
+    "key": ""
+  }
+}

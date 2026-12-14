@@ -1,1 +1,1 @@
-Se connecter avec les identifiants par défaut `admin/admin123`.
+Se connecter avec l'identifiant par défaut `admin`.

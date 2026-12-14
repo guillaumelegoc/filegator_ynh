@@ -1,1 +1,1 @@
-Login with default credentials `admin/admin123`
+Login with default credentials `admin`.

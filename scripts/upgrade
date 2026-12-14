@@ -7,36 +7,16 @@
 source /usr/share/yunohost/helpers
 
 #=================================================
-# ENSURE DOWNWARD COMPATIBILITY
-#=================================================
-ynh_script_progression "Ensuring downward compatibility..."
-
-ynh_app_setting_set_default --key=php_upload_max_filesize --value=1G
-ynh_app_setting_set_default --key=php_post_max_size --value=1G
-
-#=================================================
 # DOWNLOAD, CHECK AND UNPACK SOURCE
 #=================================================
 ynh_script_progression "Upgrading source files..."
 
-ynh_setup_source --dest_dir="$install_dir" --full_replace --keep="private configuration.php"
-
-#=================================================
-# UPDATE A CONFIG FILE
-#=================================================
-#ynh_script_progression "Updating $app's configuration files..."
-
-#dir=__DIR__
-#ynh_config_add --template="configuration_sample.php" --destination="$install_dir/configuration.php"
-
-#chown -R $app:www-data "$install_dir/configuration.php"
+ynh_setup_source --dest_dir="$install_dir"
 
 #=================================================
 # REAPPLY SYSTEM CONFIGURATIONS
 #=================================================
 ynh_script_progression "Upgrading system configurations related to $app..."
-
-ynh_config_add_phpfpm
 
 ynh_config_add_nginx
 
