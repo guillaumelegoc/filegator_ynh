@@ -69,3 +69,5 @@ armhf.sha256 = "3c154d058677b17496589b8f66bd243287f24b288b0cc92bae323b218999b5a2
 
 [resources.permissions]
 main.url = "/"
+
+[resources.ports]
